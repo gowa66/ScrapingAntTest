@@ -8,8 +8,8 @@ pip install -r requirements.txt
 pip install scrapy
 
 python
->>> from multiparser.models import create_table
->>> create_table()
->>> exit()
+from multiparser.models import create_table
+create_table()
+exit()
 
 scrapy crawl product_spider
